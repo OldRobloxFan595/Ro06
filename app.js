@@ -3,9 +3,9 @@
 // =========================================================
 const DISCORD_CLIENT_ID = "1578887949842386954";
 const BACKEND_VERIFY_URL = "https://workers.dev";
-const DISCORD_INVITE_URL = "https://discord.gg/EaJGvYf3Qy";
+const DISCORD_CHANNEL_URL = "https://discord.com/channels/1578874482888540170/1578883138615115868";
 
-// Automatically grabs your exact GitHub Pages URL (e.g., https://github.io)
+// Automatically grabs your exact GitHub Pages URL
 const CURRENT_PAGE_URL = window.location.origin + window.location.pathname;
 
 // 1. Redirect user to Discord OAuth2
@@ -34,7 +34,6 @@ window.addEventListener("DOMContentLoaded", async () => {
 
     // Handle return from Discord OAuth2
     if (code) {
-        // Remove ?code= from the browser address bar
         window.history.replaceState({}, document.title, window.location.pathname);
 
         const authStatus = document.getElementById("AuthStatus");
@@ -73,15 +72,13 @@ window.addEventListener("DOMContentLoaded", async () => {
     }
 });
 
-// 3. Unlock Ro06 Account, Discord Client Link, and .rbxl Downloads
+// 3. Unlock Ro06 Account, Direct Discord Channel Link, and .rbxl Downloads
 function unlockSiteForUser(user) {
-    // Update top header bar
     const authStatus = document.getElementById("AuthStatus");
     if (authStatus) {
         authStatus.innerHTML = `Welcome, <strong>${user.username}</strong>! (<a href="#" onclick="logout(); return false;">Logout</a>)`;
     }
 
-    // Update Account Box on index.html
     const accountPanel = document.getElementById("AccountPanel");
     if (accountPanel) {
         accountPanel.innerHTML = `
@@ -92,12 +89,12 @@ function unlockSiteForUser(user) {
         `;
     }
 
-    // Point 2007 Studio box to your Discord server instead of a ZIP file
+    // Takes verified users directly to your #downloads channel
     const clientArea = document.getElementById("ClientDownloadArea");
     if (clientArea) {
         clientArea.innerHTML = `
-            <a href="${DISCORD_INVITE_URL}" target="_blank">
-                <button class="DiscordButton">Get 2007 Studio in Discord</button>
+            <a href="${DISCORD_CHANNEL_URL}" target="_blank">
+                <button class="PlayButton">Open #downloads in Discord</button>
             </a>
         `;
     }
