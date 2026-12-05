@@ -1,0 +1,57 @@
+/* Discord & Revival Additions */
+.DiscordButton {
+    background-color: #5865F2;
+    color: #FFFFFF;
+    font-family: Verdana, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    border: 1px solid #3C45A5;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+.DiscordButton:hover {
+    background-color: #4752C4;
+}
+
+.DisabledButton {
+    background-color: #CCCCCC;
+    color: #666666;
+    border: 1px solid #999999;
+    padding: 6px 12px;
+    font-family: Verdana, sans-serif;
+    font-size: 11px;
+    cursor: not-allowed;
+}
+
+.StepList {
+    padding-left: 20px;
+    line-height: 1.6;
+}
+
+.StepList li {
+    margin-bottom: 8px;
+}
+
+.GamesTable {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+}
+
+.GamesTable th {
+    background-color: #6E99C9;
+    color: #FFFFFF;
+    text-align: left;
+    padding: 6px;
+    border: 1px solid #4A75A8;
+}
+
+.GamesTable td {
+    padding: 6px;
+    border: 1px solid #CCCCCC;
+}
+
+.GamesTable tr:nth-child(even) {
+    background-color: #F9F9F9;
+}
