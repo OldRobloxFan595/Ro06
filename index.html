@@ -12,7 +12,7 @@
             <div id="Banner">
                 <div id="Options">
                     <div id="Authentication">
-                        <span id="AuthStatus"><a href="#" onclick="loginWithDiscord()">Login via Discord</a></span>
+                        <span id="AuthStatus"><a href="#" onclick="loginWithDiscord(); return false;">Login via Discord</a></span>
                     </div>
                 </div>
                 <div id="Logo">
@@ -22,7 +22,7 @@
                 </div>
                 <div id="Alerts">
                     <div class="AlertBox">
-                        <strong>Welcome to Ro06!</strong> Verify your Discord membership to download the 2007 Studio &amp; .rbxl places!
+                        <strong>Welcome to Ro06!</strong> Verify your Discord membership to unlock the 2007 Studio &amp; .rbxl places!
                     </div>
                 </div>
             </div>
@@ -33,15 +33,15 @@
                 <span class="Separator">&nbsp;|&nbsp;</span>
                 <span><a href="games.html">Games (.rbxl)</a></span>
                 <span class="Separator">&nbsp;|&nbsp;</span>
-                <span><a href="#download-client">Download 2007 Studio</a></span>
+                <span><a href="#download-client">Get 2007 Studio</a></span>
                 <span class="Separator">&nbsp;|&nbsp;</span>
-                <span><a href="https://discord.gg/EaJGvYf3Qy" target="_blank">Join Discord</a></span>
+                <span><a href="https://discord.gg" target="_blank">Join Discord</a></span>
             </div>
         </div>
 
         <!-- Main Body Content -->
         <div id="Body">
-            <!-- Left Column: Discord Account Creation & Client Download -->
+            <!-- Left Column: Discord Account Creation & Client Box -->
             <div id="LeftColumn">
                 <div id="LoginBox" class="Box">
                     <div class="BoxHeader">Ro06 Account Gate</div>
@@ -51,47 +51,48 @@
                             <button class="DiscordButton" onclick="loginWithDiscord()">Sign Up / Login with Discord</button>
                         </div>
                         <div class="FormRow center">
-                            <a href="https://discord.gg/EaJGvYf3Qy" target="_blank" class="SmallLink">Not in the server? Join Discord first!</a>
+                            <a href="https://discord.gg" target="_blank" class="SmallLink">Not in the server? Join Discord first!</a>
                         </div>
                     </div>
                 </div>
 
-                <!-- 2007 Studio ZIP Download Box -->
+                <!-- 2007 Studio Box -->
                 <div id="download-client" class="Box">
                     <div class="BoxHeader">2007 Studio Client</div>
                     <div class="BoxContent center">
-                        <p>Download the patched 2007 ROBLOX Studio &amp; Player to load <code>.rbxl</code> files.</p>
+                        <p>The patched 2007 ROBLOX Studio client is hosted inside our Discord server.</p>
                         <div id="ClientDownloadArea">
                             <button class="DisabledButton" disabled>Locked (Verify Discord First)</button>
                         </div>
-                        <p class="SmallLink" style="margin-top:6px;">File: <code>Ro06_2007_Studio.zip</code></p>
                     </div>
                 </div>
             </div>
 
-            <!-- Right Column: Featured Place & Instructions -->
+            <!-- Right Column: Instructions & Rules -->
             <div id="RightColumn">
                 <div id="FeaturedPlace" class="Box">
                     <div class="BoxHeader">How to Play Ro06</div>
                     <div class="BoxContent">
                         <ol class="StepList">
-                            <li><strong>Join our Discord:</strong> Click <a href="https://discord.gg/EaJGvYf3Qy" target="_blank">https://discord.gg/EaJGvYf3Qy</a> to join the Ro06 server.</li>
-                            <li><strong>Verify Account:</strong> Click <em>"Sign Up / Login with Discord"</em> on the left. Our system checks if you are in the server and generates your Ro06 account.</li>
-                            <li><strong>Download 2007 Studio:</strong> Once verified, download <code>Ro06_2007_Studio.zip</code> and extract it to a folder.</li>
+                            <li><strong>Join our Discord:</strong> Click <a href="https://discord.gg" target="_blank">https://discord.gg</a> to join the Ro06 server.</li>
+                            <li><strong>Verify Account:</strong> Click <em>"Sign Up / Login with Discord"</em> on the left. Our system checks if you are in the server and creates your Ro06 account.</li>
+                            <li><strong>Get 2007 Studio:</strong> Once verified, grab the 2007 Studio client from our Discord downloads channel and extract it.</li>
                             <li><strong>Grab a .rbxl Map:</strong> Go to the <a href="games.html">Games (.rbxl)</a> tab to download classic places and open them in Studio!</li>
                         </ol>
                     </div>
                 </div>
 
-                <!-- News & Updates -->
-                <div id="NewsBox" class="Box">
-                    <div class="BoxHeader">Ro06 Revival News</div>
+                <!-- Ro06 Rules Box -->
+                <div id="RulesBox" class="Box">
+                    <div class="BoxHeader">Ro06 Community &amp; Revival Rules</div>
                     <div class="BoxContent">
-                        <ul class="NewsList">
-                            <li><span class="Date">Update:</span> Discord OAuth2 member verification is now live!</li>
-                            <li><span class="Date">Release:</span> <code>https://discord.gg/EaJGvYf3Qy</code> uploaded with working Solo &amp; Play modes.</li>
-                            <li><span class="Date">Maps:</span> Crossroads, Chaos Canyon, and Happy Home added to the <code>.rbxl</code> archive.</li>
-                        </ul>
+                        <ol class="StepList">
+                            <li><strong>Be Respectful:</strong> No harassment, hate speech, slurs, or toxic behavior toward other members or staff.</li>
+                            <li><strong>No Exploiting or Malicious Files:</strong> Do not share modified clients, virus-infected <code>.rbxl</code> maps, or exploits.</li>
+                            <li><strong>Stay in the Discord Server:</strong> Leaving the official Ro06 Discord server will revoke your website account access.</li>
+                            <li><strong>Keep It Classic:</strong> Keep shared maps and builds appropriate for the 2006/2007 era and follow Discord Terms of Service.</li>
+                            <li><strong>No Spam or Self-Promotion:</strong> Do not advertise unrelated revivals, Discord servers, or spam links in chat.</li>
+                        </ol>
                     </div>
                 </div>
             </div>
@@ -109,5 +110,4 @@
 
     <script src="app.js"></script>
 </body>
-                      </html>
-                      
+</html>
