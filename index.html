@@ -12,7 +12,7 @@
             <div id="Banner">
                 <div id="Options">
                     <div id="Authentication">
-                        <span id="AuthStatus"><a href="#" onclick="loginWithDiscord(); return false;">Login via Discord</a></span>
+                        <span id="AuthStatus"><a href="#LoginBox">Login</a> | <a href="#SignUpBox">Sign Up</a></span>
                     </div>
                 </div>
                 <div id="Logo">
@@ -22,7 +22,7 @@
                 </div>
                 <div id="Alerts">
                     <div class="AlertBox">
-                        <strong>Welcome to Ro06!</strong> Verify your Discord membership to unlock the 2007 Studio &amp; .rbxl places!
+                        <strong>Welcome to Ro06!</strong> Create a free account or log in to unlock the 2007 Studio &amp; .rbxl places!
                     </div>
                 </div>
             </div>
@@ -41,18 +41,76 @@
 
         <!-- Main Body Content -->
         <div id="Body">
-            <!-- Left Column: Discord Account Creation & Client Box -->
+            <!-- Left Column: Classic 2007 Member Login & Sign Up -->
             <div id="LeftColumn">
+                <!-- Member Login Box -->
                 <div id="LoginBox" class="Box">
-                    <div class="BoxHeader">Ro06 Account Gate</div>
-                    <div class="BoxContent" id="AccountPanel">
-                        <p>To create an account and access downloads, you must be in the official <strong>Ro06 Discord Server</strong>.</p>
-                        <div class="FormRow center">
-                            <button class="DiscordButton" onclick="loginWithDiscord()">Sign Up / Login with Discord</button>
-                        </div>
-                        <div class="FormRow center">
-                            <a href="https://discord.gg" target="_blank" class="SmallLink">Not in the server? Join Discord first!</a>
-                        </div>
+                    <div class="BoxHeader">Member Login</div>
+                    <div class="BoxContent" id="LoginPanel">
+                        <form onsubmit="handleLogin(event)">
+                            <div class="FormRow">
+                                <label for="loginUsername">Character Name:</label><br>
+                                <input type="text" id="loginUsername" class="TextBox" required>
+                            </div>
+                            <div class="FormRow">
+                                <label for="loginPassword">Password:</label><br>
+                                <input type="password" id="loginPassword" class="TextBox" required>
+                            </div>
+                            <div class="FormRow">
+                                <input type="checkbox" id="rememberMe" checked>
+                                <label for="rememberMe" class="SmallLink">Remember my username &amp; password</label>
+                            </div>
+                            <div class="FormRow center">
+                                <input type="submit" value="Login" class="Button">
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Classic 2006/2007 Sign Up Box -->
+                <div id="SignUpBox" class="Box">
+                    <div class="BoxHeader">Create Free Ro06 Account</div>
+                    <div class="BoxContent">
+                        <form onsubmit="handleSignUp(event)">
+                            <div class="FormRow">
+                                <label for="regUsername">Character Name (Username):</label><br>
+                                <input type="text" id="regUsername" class="TextBox" minlength="3" maxlength="20" placeholder="3-20 characters" required>
+                            </div>
+                            <div class="FormRow">
+                                <label for="regPassword">Password:</label><br>
+                                <input type="password" id="regPassword" class="TextBox" minlength="4" required>
+                            </div>
+                            <div class="FormRow">
+                                <label>Gender:</label><br>
+                                <input type="radio" name="gender" id="genderBoy" value="Boy" checked>
+                                <label for="genderBoy">Boy</label>
+                                &nbsp;&nbsp;
+                                <input type="radio" name="gender" id="genderGirl" value="Girl">
+                                <label for="genderGirl">Girl</label>
+                            </div>
+                            <div class="FormRow">
+                                <label>Birthday:</label><br>
+                                <select id="bdayMonth" class="SmallSelect" required>
+                                    <option value="January">Jan</option>
+                                    <option value="February">Feb</option>
+                                    <option value="March">Mar</option>
+                                    <option value="April">Apr</option>
+                                    <option value="May">May</option>
+                                    <option value="June">Jun</option>
+                                    <option value="July">Jul</option>
+                                    <option value="August">Aug</option>
+                                    <option value="September">Sep</option>
+                                    <option value="October">Oct</option>
+                                    <option value="November">Nov</option>
+                                    <option value="December">Dec</option>
+                                </select>
+                                <select id="bdayDay" class="SmallSelect" required></select>
+                                <select id="bdayYear" class="SmallSelect" required></select>
+                            </div>
+                            <div class="FormRow center" style="margin-top: 10px;">
+                                <button type="submit" class="PlayButton" style="font-size: 13px; padding: 6px 14px;">Sign Up FREE!</button>
+                            </div>
+                        </form>
                     </div>
                 </div>
 
@@ -60,9 +118,9 @@
                 <div id="download-client" class="Box">
                     <div class="BoxHeader">2007 Studio Client</div>
                     <div class="BoxContent center">
-                        <p>The patched 2007 ROBLOX Studio client is hosted inside our Discord server.</p>
+                        <p>The patched 2007 ROBLOX Studio client is available in our official Discord server.</p>
                         <div id="ClientDownloadArea">
-                            <button class="DisabledButton" disabled>Locked (Verify Discord First)</button>
+                            <button class="DisabledButton" disabled>Locked (Log In First)</button>
                         </div>
                     </div>
                 </div>
@@ -74,10 +132,10 @@
                     <div class="BoxHeader">How to Play Ro06</div>
                     <div class="BoxContent">
                         <ol class="StepList">
-                            <li><strong>Join our Discord:</strong> Click <a href="https://discord.gg" target="_blank">https://discord.gg</a> to join the Ro06 server.</li>
-                            <li><strong>Verify Account:</strong> Click <em>"Sign Up / Login with Discord"</em> on the left. Our system checks if you are in the server and creates your Ro06 account.</li>
-                            <li><strong>Get 2007 Studio:</strong> Once verified, grab the 2007 Studio client from our Discord downloads channel and extract it.</li>
-                            <li><strong>Grab a .rbxl Map:</strong> Go to the <a href="games.html">Games (.rbxl)</a> tab to download classic places and open them in Studio!</li>
+                            <li><strong>Create an Account:</strong> Fill out the <em>Create Free Ro06 Account</em> box on the left with your Character Name, Password, Gender, and Birthday.</li>
+                            <li><strong>Join our Discord Server:</strong> Click <a href="https://discord.gg" target="_blank">Join Discord</a> to enter the Ro06 community server.</li>
+                            <li><strong>Get 2007 Studio:</strong> Once logged in, click the unlocked button on the left to join our Discord server and grab the client.</li>
+                            <li><strong>Grab a .rbxl Map:</strong> Go to the <a href="games.html">Games (.rbxl)</a> tab to download classic places and open them in 2007 Studio!</li>
                         </ol>
                     </div>
                 </div>
@@ -89,9 +147,9 @@
                         <ol class="StepList">
                             <li><strong>Be Respectful:</strong> No harassment, hate speech, slurs, or toxic behavior toward other members or staff.</li>
                             <li><strong>No Exploiting or Malicious Files:</strong> Do not share modified clients, virus-infected <code>.rbxl</code> maps, or exploits.</li>
-                            <li><strong>Stay in the Discord Server:</strong> Leaving the official Ro06 Discord server will revoke your website account access.</li>
                             <li><strong>Keep It Classic:</strong> Keep shared maps and builds appropriate for the 2006/2007 era and follow Discord Terms of Service.</li>
                             <li><strong>No Spam or Self-Promotion:</strong> Do not advertise unrelated revivals, Discord servers, or spam links in chat.</li>
+                            <li><strong>One Account Per Player:</strong> Do not create alt accounts to bypass bans or rules.</li>
                         </ol>
                     </div>
                 </div>
