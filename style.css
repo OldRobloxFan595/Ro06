@@ -1,57 +1,322 @@
-/* Discord & Revival Additions */
+/* =========================================================
+   AUTHENTIC 2007 ROBLOX PORTAL STYLESHEET (Ro06)
+   ========================================================= */
+body {
+    background-color: #E8E8E8;
+    background-image: 
+        linear-gradient(45deg, #DFDFDF 25%, transparent 25%), 
+        linear-gradient(-45deg, #DFDFDF 25%, transparent 25%), 
+        linear-gradient(45deg, transparent 75%, #DFDFDF 75%), 
+        linear-gradient(-45deg, transparent 75%, #DFDFDF 75%);
+    background-size: 20px 20px;
+    background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+    font-family: Verdana, Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: #000000;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    color: #0000FF;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #551A8B;
+}
+
+a:hover {
+    color: #FF0000;
+}
+
+#Container {
+    width: 900px;
+    margin: 8px auto;
+    background-color: #FFFFFF;
+    border: 1px solid #888888;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.25);
+}
+
+/* Header & Classic 2007 Banner */
+#Banner {
+    height: 76px;
+    background: linear-gradient(to bottom, #7BA7D7 0%, #4E7BB0 50%, #3E6B9E 100%);
+    position: relative;
+    border-bottom: 1px solid #000000;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+#Options {
+    float: left;
+    color: #FFFFFF;
+    font-size: 11px;
+}
+
+#Options a {
+    color: #FFFFFF;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#Options a:hover {
+    text-decoration: underline;
+    color: #FFFF99;
+}
+
+#Logo {
+    position: absolute;
+    left: 50%;
+    top: 10px;
+    transform: translateX(-50%);
+}
+
+#Logo a {
+    text-decoration: none;
+}
+
+.logo-text {
+    font-family: "Arial Black", Impact, sans-serif;
+    font-size: 40px;
+    font-weight: 900;
+    color: #E60000;
+    letter-spacing: -2px;
+    text-shadow: 
+        -2px -2px 0 #FFFFFF,  
+         2px -2px 0 #FFFFFF,
+        -2px  2px 0 #FFFFFF,
+         2px  2px 0 #FFFFFF,
+        -2px  0px 0 #FFFFFF,
+         2px  0px 0 #FFFFFF,
+         0px -2px 0 #FFFFFF,
+         0px  2px 0 #FFFFFF,
+         3px  4px 4px rgba(0, 0, 0, 0.65);
+}
+
+#Alerts {
+    float: right;
+    width: 240px;
+}
+
+.AlertBox {
+    background-color: #FFFFCC;
+    border: 1px solid #CC9900;
+    padding: 5px 7px;
+    font-size: 10px;
+    color: #222222;
+    line-height: 1.35;
+}
+
+/* 2007 Navigation Bar */
+.Navigation {
+    background: linear-gradient(to bottom, #6E99C9 0%, #5782B2 100%);
+    border-bottom: 1px solid #000000;
+    text-align: center;
+    padding: 6px 0;
+    font-size: 13px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+.Navigation a {
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 0 8px;
+}
+
+.Navigation a:visited {
+    color: #FFFFFF;
+}
+
+.Navigation a:hover {
+    text-decoration: underline;
+    color: #FFFF99;
+}
+
+.Separator {
+    color: #B8D0EB;
+}
+
+/* Two-Column 2007 Layout */
+#Body {
+    padding: 12px;
+    background-color: #FFFFFF;
+}
+
+#LeftColumn {
+    float: left;
+    width: 245px;
+}
+
+#RightColumn {
+    float: right;
+    width: 618px;
+}
+
+.Clear {
+    clear: both;
+}
+
+/* Classic 2007 Steel-Blue Boxes */
+.Box {
+    border: 1px solid #6E99C9;
+    margin-bottom: 12px;
+    background-color: #FFFFFF;
+}
+
+.BoxHeader {
+    background: linear-gradient(to bottom, #7CA5D3 0%, #5D88B8 100%);
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 12px;
+    padding: 5px 8px;
+    border-bottom: 1px solid #4A75A8;
+    text-shadow: 1px 1px 0 #3A5F8A;
+}
+
+.BoxContent {
+    padding: 10px;
+    line-height: 1.45;
+}
+
+/* Classic 2007 Form Elements & Beveled Buttons */
+.FormRow {
+    margin-bottom: 8px;
+}
+
+.TextBox {
+    width: 94%;
+    border-top: 1px solid #666666;
+    border-left: 1px solid #666666;
+    border-right: 1px solid #CCCCCC;
+    border-bottom: 1px solid #CCCCCC;
+    background-color: #FFFFFF;
+    padding: 3px 4px;
+    font-family: Verdana, sans-serif;
+    font-size: 11px;
+}
+
+.SmallSelect {
+    border-top: 1px solid #666666;
+    border-left: 1px solid #666666;
+    border-right: 1px solid #CCCCCC;
+    border-bottom: 1px solid #CCCCCC;
+    font-family: Verdana, sans-serif;
+    font-size: 11px;
+    padding: 2px;
+    margin-right: 2px;
+    background-color: #FFFFFF;
+}
+
+.Button {
+    background-color: #EEEEEE;
+    border-top: 1px solid #FFFFFF;
+    border-left: 1px solid #FFFFFF;
+    border-right: 1px solid #666666;
+    border-bottom: 1px solid #666666;
+    padding: 4px 12px;
+    font-family: Verdana, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    color: #000000;
+    cursor: pointer;
+}
+
+.Button:hover {
+    background-color: #E0E8F5;
+    border-color: #4A75A8;
+}
+
+.Button:active {
+    border-top: 1px solid #666666;
+    border-left: 1px solid #666666;
+    border-right: 1px solid #FFFFFF;
+    border-bottom: 1px solid #FFFFFF;
+}
+
+/* Iconic 2007 Comic Sans Green Button */
+.PlayButton {
+    background: linear-gradient(to bottom, #66CC33 0%, #339900 100%);
+    color: #FFFFFF;
+    font-family: "Comic Sans MS", Verdana, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    border-top: 2px solid #99EE66;
+    border-left: 2px solid #99EE66;
+    border-right: 2px solid #1E5C00;
+    border-bottom: 2px solid #1E5C00;
+    padding: 7px 18px;
+    cursor: pointer;
+    text-shadow: 1px 1px 1px #000000;
+}
+
+.PlayButton:hover {
+    background: linear-gradient(to bottom, #77DD44 0%, #44AA11 100%);
+}
+
 .DiscordButton {
-    background-color: #5865F2;
+    background: linear-gradient(to bottom, #6B78F8 0%, #4752C4 100%);
     color: #FFFFFF;
     font-family: Verdana, sans-serif;
     font-size: 11px;
     font-weight: bold;
-    border: 1px solid #3C45A5;
-    padding: 6px 12px;
+    border-top: 1px solid #9AA3FF;
+    border-left: 1px solid #9AA3FF;
+    border-right: 1px solid #2C348A;
+    border-bottom: 1px solid #2C348A;
+    padding: 6px 14px;
     cursor: pointer;
+    text-shadow: 1px 1px 0 #232970;
 }
 
 .DiscordButton:hover {
-    background-color: #4752C4;
+    background: linear-gradient(to bottom, #7985FF 0%, #5865F2 100%);
 }
 
 .DisabledButton {
-    background-color: #CCCCCC;
-    color: #666666;
-    border: 1px solid #999999;
-    padding: 6px 12px;
+    background-color: #DCDCDC;
+    color: #777777;
+    border: 1px solid #AAAAAA;
+    padding: 5px 12px;
     font-family: Verdana, sans-serif;
     font-size: 11px;
     cursor: not-allowed;
 }
 
+.center {
+    text-align: center;
+}
+
+.SmallLink {
+    font-size: 10px;
+}
+
+/* Lists & Rules */
 .StepList {
     padding-left: 20px;
+    margin: 4px 0;
     line-height: 1.6;
 }
 
 .StepList li {
-    margin-bottom: 8px;
+    margin-bottom: 7px;
 }
 
-.GamesTable {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 11px;
+/* Classic 2007 Footer */
+#Footer {
+    text-align: center;
+    padding: 10px 12px 14px 12px;
+    font-size: 10px;
+    color: #555555;
+    background-color: #F7F7F7;
+    border-top: 1px solid #CCCCCC;
 }
 
-.GamesTable th {
-    background-color: #6E99C9;
-    color: #FFFFFF;
-    text-align: left;
-    padding: 6px;
-    border: 1px solid #4A75A8;
+#Footer hr {
+    display: none;
 }
 
-.GamesTable td {
-    padding: 6px;
-    border: 1px solid #CCCCCC;
-}
-
-.GamesTable tr:nth-child(even) {
-    background-color: #F9F9F9;
+.Copyright {
+    margin: 0;
 }
