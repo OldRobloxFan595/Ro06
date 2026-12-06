@@ -1,4 +1,4 @@
-const DISCORD_SERVER_URL = "https://discord.gg/EaJGvYf3Qy";
+const DISCORD_SERVER_URL = "https://discord.gg/23CFYzEYW6";
 
 // 1. Populate Birthday Dropdowns & Restore Saved Login Credentials on Page Load
 window.addEventListener("DOMContentLoaded", () => {
@@ -113,7 +113,7 @@ function handleLogin(event) {
     }
 }
 
-// 4. Unlock Ro06 Profile, Discord Server Button, and .rbxl Games
+// 4. Unlock Ro06 Profile & Discord Server Button
 function unlockSiteForUser(account) {
     const authStatus = document.getElementById("AuthStatus");
     if (authStatus) {
@@ -139,7 +139,6 @@ function unlockSiteForUser(account) {
         signUpBox.style.display = "none";
     }
 
-    // Points only to your Discord server invite
     const clientArea = document.getElementById("ClientDownloadArea");
     if (clientArea) {
         clientArea.innerHTML = `
@@ -148,21 +147,6 @@ function unlockSiteForUser(account) {
             </a>
         `;
     }
-
-    const warning = document.getElementById("GamesWarning");
-    if (warning) {
-        warning.style.display = "none";
-    }
-
-    document.querySelectorAll(".RbxlBtn").forEach(btn => {
-        btn.disabled = false;
-        btn.classList.remove("DisabledButton");
-        btn.classList.add("Button");
-        btn.innerText = "Download .rbxl";
-        btn.onclick = () => {
-            window.location.href = btn.getAttribute("data-file");
-        };
-    });
 }
 
 // 5. Logout (returns to login box with username & password pre-filled)
