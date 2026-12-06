@@ -320,3 +320,29 @@ a:hover {
 .Copyright {
     margin: 0;
 }
+/* Roney & Tix Currency Badges */
+.CurrencyRoney {
+    color: #008000;
+    font-weight: bold;
+}
+
+.CurrencyTix {
+    color: #CC6600;
+    font-weight: bold;
+}
+
+#Options .CurrencyRoney {
+    color: #99FF99;
+}
+
+#Options .CurrencyTix {
+    color: #FFCC66;
+}
+
+.CurrencyBox {
+    background-color: #F4F8FC;
+    border: 1px solid #B8D0EB;
+    padding: 6px 8px;
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
