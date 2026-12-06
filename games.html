@@ -1,10 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ro06 - Games (.rbxl Archive)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="Container">
+        <div id="Header">
+            <div id="Banner">
+                <div id="Options">
+                    <div id="Authentication">
+                        <span id="AuthStatus"><a href="index.html#LoginBox">Login</a> | <a href="index.html#SignUpBox">Sign Up</a></span>
+                    </div>
+                </div>
+                <div id="Logo">
+                    <a href="index.html"><span class="logo-text">Ro06</span></a>
+                </div>
+                <div id="Alerts">
+                    <div class="AlertBox">
+                        Download <strong>.rbxl</strong> place files below and open them with <strong>Ro06 2007 Studio</strong>!
+                    </div>
+                </div>
+            </div>
             <div class="Navigation">
                 <span><a href="index.html">Home</a></span>
                 <span class="Separator">&nbsp;|&nbsp;</span>
                 <span><a href="games.html">Games (.rbxl)</a></span>
                 <span class="Separator">&nbsp;|&nbsp;</span>
-                <span><a href="index.html#download-client">Download 2007 Studio</a></span>
+                <span><a href="index.html#download-client">Get 2007 Studio</a></span>
                 <span class="Separator">&nbsp;|&nbsp;</span>
-                <span><a href="https://discord.gg/EaJGvYf3Qy" target="_blank">Join Discord</a></span>
+                <span><a href="https://discord.gg" target="_blank">Join Discord</a></span>
             </div>
-            
+        </div>
+
+        <div id="Body">
+            <div class="Box">
+                <div class="BoxHeader">Available .rbxl Places (Members Only)</div>
+                <div class="BoxContent">
+                    <div id="GamesWarning" class="AlertBox" style="margin-bottom: 12px;">
+                        <strong>Notice:</strong> You must <a href="index.html#LoginBox">log in</a> or <a href="index.html#SignUpBox">create a Ro06 account</a> on the Home page to unlock <code>.rbxl</code> downloads.
+                    </div>
+
+                    <div style="margin-bottom: 12px; text-align: right;">
+                        <a href="https://discord.gg" target="_blank">
+                            <button class="DiscordButton">Join Discord Server</button>
+                        </a>
+                    </div>
+
+                    <table class="GamesTable">
+                        <thead>
+                            <tr>
+                                <th>Place Name</th>
+                                <th>Creator</th>
+                                <th>Description</th>
+                                <th>File</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Crossroads (2007)</strong></td>
+                                <td>ROBLOX</td>
+                                <td>Classic 4-way brickbattle map with tower, trampoline, and weapons.</td>
+                                <td><button class="RbxlBtn DisabledButton" data-file="downloads/Crossroads_2007.rbxl" disabled>Locked</button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Chaos Canyon</strong></td>
+                                <td>ROBLOX</td>
+                                <td>Destructible cliffs, bridges, and tower battleground.</td>
+                                <td><button class="RbxlBtn DisabledButton" data-file="downloads/Chaos_Canyon.rbxl" disabled>Locked</button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Happy Home in Robloxia</strong></td>
+                                <td>ROBLOX</td>
+                                <td>Classic starter house with green baseplate and skybox.</td>
+                                <td><button class="RbxlBtn DisabledButton" data-file="downloads/Happy_Home.rbxl" disabled>Locked</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div id="Footer">
+            <hr>
+            <p class="Copyright">Ro06 Revival Project — Classic 2006/2007 preservation project.</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
