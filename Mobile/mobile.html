@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Ro06 Mobile (2011)</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #C5CCD4;
+            background-image: repeating-linear-gradient(90deg, #C5CCD4, #C5CCD4 5px, #CBD2D8 5px, #CBD2D8 7px);
+            font-family: Helvetica, Arial, sans-serif;
+            font-size: 14px;
+            color: #000000;
+            user-select: none;
+        }
+        .iOSHeader {
+            background: linear-gradient(to bottom, #6D84A2 0%, #2D4566 50%, #1E3554 51%, #284266 100%);
+            border-bottom: 1px solid #0F1D30;
+            color: #FFFFFF;
+            height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 12px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+        }
+        .iOSHeaderTitle {
+            font-size: 18px;
+            font-weight: bold;
+            text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.7);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .iOSHeaderTitle img {
+            height: 28px;
+            width: auto;
+        }
+        .iOSTabs {
+            display: flex;
+            background-color: #222222;
+            border-bottom: 1px solid #000000;
+        }
+        .iOSTab {
+            flex: 1;
+            text-align: center;
+            padding: 11px 0;
+            color: #AAAAAA;
+            font-size: 13px;
+            font-weight: bold;
+            cursor: pointer;
+            border-right: 1px solid #333333;
+        }
+        .iOSTab:last-child {
+            border-right: none;
+        }
+        .iOSTab.active {
+            background: linear-gradient(to bottom, #444444 0%, #222222 100%);
+            color: #FFFFFF;
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.6);
+        }
+        .AppContent {
+            max-width: 480px;
+            margin: 12px auto;
+            padding: 0 10px 30px 10px;
+        }
+        .SectionLabel {
+            font-size: 13px;
+            font-weight: bold;
+            color: #4C566C;
+            text-shadow: 0 1px 0 #FFFFFF;
+            margin: 12px 0 6px 8px;
+        }
+        .iOSGroup {
+            background-color: #FFFFFF;
+            border: 1px solid #A1A7AE;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 14px;
+            box-shadow: 0 1px 0 #FFFFFF;
+        }
+        .iOSRow {
+            padding: 12px 14px;
+            border-bottom: 1px solid #D9D9D9;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .iOSRow:last-child {
+            border-bottom: none;
+        }
+        .RoneyBadge {
+            background-color: #E6F7E6;
+            border: 1px solid #339933;
+            color: #007700;
+            font-weight: bold;
+            padding: 3px 8px;
+            border-radius: 6px;
+        }
+        .TixBadge {
+            background-color: #FFF4E0;
+            border: 1px solid #CC7A00;
+            color: #B35900;
+            font-weight: bold;
+            padding: 3px 8px;
+            border-radius: 6px;
+        }
+        .NoticeBanner2011 {
+            background-color: #FFF8DC;
+            border: 1px solid #D4B14A;
+            border-radius: 8px;
+            padding: 10px 12px;
+            font-size: 12px;
+            color: #443300;
+            line-height: 1.4;
+            margin-bottom: 12px;
+        }
+        .iOSInput {
+            width: 100%;
+            box-sizing: border-box;
+            border: none;
+            font-size: 14px;
+            padding: 4px 0;
+            outline: none;
+        }
+        .iOSBtn {
+            display: block;
+            width: 100%;
+            box-sizing: border-box;
+            text-align: center;
+            background: linear-gradient(to bottom, #6D84A2 0%, #284266 100%);
+            color: #FFFFFF;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 11px;
+            border-radius: 8px;
+            text-decoration: none;
+            border: 1px solid #1A2D47;
+            margin-top: 8px;
+            cursor: pointer;
+        }
+        .DisabledPlay2011 {
+            background-color: #E0E0E0;
+            color: #777777;
+            border: 1px solid #BBBBBB;
+            border-radius: 6px;
+            padding: 6px 10px;
+            font-size: 11px;
+            font-weight: bold;
+        }
+        .TabSection {
+            display: none;
+        }
+        .TabSection.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="iOSHeader">
+        <div class="iOSHeaderTitle">
+            <img src="Ro06-5-12-2026.png" alt="Ro06">
+            <span>Ro06 Mobile</span>
+        </div>
+    </div>
+    <div class="iOSTabs">
+        <div class="iOSTab active" onclick="switchMobileTab('profile', this)">My Ro06</div>
+        <div class="iOSTab" onclick="switchMobileTab('games', this)">Games</div>
+    </div>
+    <div class="AppContent">
+        <div id="tab-profile" class="TabSection active">
+            <div id="MobileLoggedOut" style="display: none;">
+                <div class="SectionLabel">SIGN IN TO RO06</div>
+                <form onsubmit="handleMobileLogin(event)">
+                    <div class="iOSGroup">
+                        <div class="iOSRow">
+                            <input type="text" id="mLoginUser" class="iOSInput" placeholder="Character Name" required>
+                        </div>
+                        <div class="iOSRow">
+                            <input type="password" id="mLoginPass" class="iOSInput" placeholder="Password" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="iOSBtn">Log In</button>
+                </form>
+                <div class="NoticeBanner2011" style="margin-top: 12px;">
+                    Don't have an account yet? Create one on the Ro06 website first, then log in here to view your Roney and Tix!
+                </div>
+            </div>
+            <div id="MobileLoggedIn" style="display: none;">
+                <div class="SectionLabel">CHARACTER INFO</div>
+                <div class="iOSGroup">
+                    <div class="iOSRow">
+                        <span>Character Name</span>
+                        <strong id="mUsername">-</strong>
+                    </div>
+                    <div class="iOSRow">
+                        <span>Gender</span>
+                        <strong id="mGender">-</strong>
+                    </div>
+                    <div class="iOSRow">
+                        <span>Birthday</span>
+                        <span id="mBirthday">-</span>
+                    </div>
+                </div>
+                <div class="SectionLabel">MY BALANCE</div>
+                <div class="iOSGroup">
+                    <div class="iOSRow">
+                        <span><strong>Roney</strong></span>
+                        <span class="RoneyBadge" id="mRoney">0 R$</span>
+                    </div>
+                    <div class="iOSRow">
+                        <span><strong>Tix</strong></span>
+                        <span class="TixBadge" id="mTix">0 Tx</span>
+                    </div>
+                </div>
+                <div class="NoticeBanner2011">
+                    <strong>2011 Mobile App Notice:</strong> Mobile 3D gameplay was not released until 2012. You can view your Roney, Tix, and browse Games here—use 2007 Studio on PC to play!
+                </div>
+                <button class="iOSBtn" onclick="mobileLogout()">Log Out</button>
+            </div>
+        </div>
+        <div id="tab-games" class="TabSection">
+            <div class="NoticeBanner2011">
+                <strong>Mobile Gameplay Unavailable (2011):</strong> Playing games on mobile is disabled (gameplay released in 2012). Join the Discord server to browse and play games on PC!
+            </div>
+            <div class="SectionLabel">COMMUNITY GAMES</div>
+            <div class="iOSGroup">
+                <div class="iOSRow">
+                    <div>
+                        <strong>#share-games Channel</strong><br>
+                        <span style="font-size: 12px; color: #666666;">Official Ro06 Discord Server</span>
+                    </div>
+                    <span class="DisabledPlay2011">PC Only</span>
+                </div>
+            </div>
+            <a href="YOUR_DISCORD_INVITE" target="_blank" class="iOSBtn">Join Discord Server</a>
+        </div>
+    </div>
+    <script src="mobile.js"></script>
+</body>
+  </html>
