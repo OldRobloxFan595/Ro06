@@ -8,7 +8,6 @@ window.addEventListener("DOMContentLoaded", () => {
     const savedAccount = JSON.parse(localStorage.getItem("ro06_account"));
     const savedCreds = JSON.parse(localStorage.getItem("ro06_remembered_creds"));
 
-    // Pre-fill login box when returning to the site after closing it
     if (savedCreds) {
         const userField = document.getElementById("loginUsername");
         const passField = document.getElementById("loginPassword");
@@ -18,7 +17,6 @@ window.addEventListener("DOMContentLoaded", () => {
         if (remCheck) remCheck.checked = true;
     }
 
-    // If already logged in during this visit, unlock the site
     if (isLoggedIn && savedAccount) {
         unlockSiteForUser(savedAccount);
     }
